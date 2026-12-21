@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMI Calculator</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <a href="#">BMI Calculator</a>
+      </div>
+
+      <nav>
+        <button id="themeToggle" aria-label="Enable dark mode" aria-pressed="false">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Input Section -->
+      <section class="hero" id="hero">
+        <div class="heading">
+          <h1>Calculate Your BMI</h1>
+          <p>Check your Body Mass Index in seconds.</p>
+        </div>
+
+        <div class="input-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="Enter your name" />
+        </div>
+
+        <div class="input-group">
+          <label for="height">Height (cm)</label>
+          <input type="number" id="height" placeholder="Enter your height" />
+        </div>
+
+        <div class="input-group">
+          <label for="weight">Weight (kg)</label>
+          <input type="number" id="weight" placeholder="Enter your weight" />
+        </div>
+
+        <button class="primary-btn" onclick="calculateBMI()">Calculate BMI</button>
+
+        <p class="footer-text">Your health journey starts here.</p>
+      </section>
+
+      <!-- Result Section -->
+      <section id="result">
+        <div class="result-icon">
+          <i class="fa-solid fa-heart-pulse"></i>
+        </div>
+
+        <h2>Your BMI Result</h2>
+
+        <p id="greeting"></p>
+
+        <p id="bmiOutput" class="bmi-value"></p>
+
+        <p id="category"></p>
+
+        <button class="primary-btn" onclick="goBack()">
+          <i class="fa-solid fa-arrow-left"></i>
+          Calculate Again
+        </button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
